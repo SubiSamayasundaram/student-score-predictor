@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎓 Student Score Predictor
+# 🎓 Students Score Predictor
 
 ### Machine Learning Academic Performance Prediction
 
